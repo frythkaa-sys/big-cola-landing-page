@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* --- الإعدادات العامة --- */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background: #ecf4fb;
+    overflow-x: hidden;
+}
+
+/* --- الهيدر (Header) --- */
+header {
+    background: radial-gradient(circle, rgb(226, 0, 14) 0%, rgb(197, 4, 9) 76%, rgb(160, 6, 8) 100%);
+    min-height: 100vh;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+.container {
+    width: 85%;
+    margin: 0 auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- القائمة العلوية (Nav) --- */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+}
+
+nav img {
+    width: 90px;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: 10px 15px;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s;
+    text-transform: uppercase;
+}
+
+nav ul li a:hover {
+    color: #f4e412;
+}
+
+/* --- محتوى الصفحة الرئيسي (Contant) --- */
+.contant {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 0;
+}
+
+.contant-text {
+    flex: 1.2;
+}
+
+.contant-text h1 {
+    font-size: 75px;
+    text-shadow: 4px 4px 0 #25252d, 1px 1px 0 #25252d;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.contant-text p {
+    font-weight: 300;
+    line-height: 1.5;
+    margin-bottom: 40px;
+    width: 85%;
+}
+
+.contant-text a {
+    text-decoration: none;
+    color: #290001;
+    font-size: 15px;
+    padding: 12px 25px;
+    border-radius: 30px;
+    background-color: #f4e412;
+    transition: all 0.3s ease;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.contant-text a:hover {
+    color: #f4e412;
+    background-color: transparent;
+    border: 1px solid #f4e412;
+    transform: translateY(-2px);
+}
+
+.contant-img {
+    flex: 1;
+    text-align: center;
+}
+
+.contant-img img {
+    width: 100%;
+    max-width: 320px;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+    animation: floatCan 4s ease-in-out infinite;
+}
+
+@keyframes floatCan {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+
+.contant-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contant-icons a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.contant-icons i {
+    font-size: 25px;
+    text-shadow: 3px 3px 0 #25252d, 1px 1px 0 #25252d;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.contant-icons a:hover i {
+    color: #f4e412;
+    transform: scale(1.2);
+}
+
+/* --- قسم الآراء (Testimonials) --- */
+#testimonial {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f0001;
+    padding: 80px 0;
+}
+
+#testimonial h2 {
+    font-size: 36px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.hr {
+    height: 3px;
+    width: 120px;
+    background-color: red;
+    margin: 15px 0 40px;
+}
+
+#testimonial .row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    width: 85%;
+    margin: 0 auto;
+    gap: 20px;
+}
+
+#testimonial .row .card { 
+    background-color: #fff;
+    flex: 1;
+    padding: 40px 20px;
+    border-radius: 5px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+#testimonial .row .card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+#testimonial .row .card h3 {
+    font-size: 20px;
+    color: #111;
+}
+
+#testimonial .row .card .stars {
+    margin: 12px 0;
+    color: red;
+    font-size: 14px;
+}
+
+#testimonial .row .card p {
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #555;
+}
+
+/* --- قسم المعرض (Photos Grid) --- */
+.photos {
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    width: 85%;
+    grid-gap: 20px;
+}
+
+.photos img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: 0.4s ease;
+    border-radius: 6px;
+}
+
+.photos img:hover {
+    transform: scale(1.04);
+}
+
+/* --- قسم كروت التقنيات (Technologies Grid) --- */
+.container1 {
+    background: linear-gradient(45deg, blueviolet, lightgreen);
+    padding: 70px 7.5%;
+}
+
+.container1 .heading {
+    text-align: center;
+    padding-bottom: 40px;
+    color: #fff;
+    text-shadow: 0 5px 10px rgba(0, 0, 0, .2);
+    font-size: 45px;
+    text-transform: uppercase;
+}
+
+.container1 .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+}
+
+.container1 .box-container .box {
+    box-shadow: 0 5px 10px rgba(0, 0, 0, .2);
+    border-radius: 5px;
+    background: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box-container img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.container1 .box-container .box h3 {
+    margin-top: 10px;
+    font-size: 22px;
+}
+
+.container1 .box-container .box p {
+    font-size: 16px;
+    padding: 15px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* ستايل الأزرار الموحد داخل الصناديق */
+.new {
+    text-decoration: none;
+    display: inline-block;
+    background-color: #333;
+    color: #fff;
+    font-size: 15px;
+    border-radius: 8px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+}
+
+.new:hover {
+    background-color: #111;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .3);
+    transform: translateY(-2px);
+}
+
+.box:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, .2);
+    transform: translateY(-5px);
+}
+
+/* --- الفوتر المحترف المضاف (Footer) --- */
+.footer {
+    background-color: #111;
+    color: #fff;
+    padding: 30px 0;
+    margin-top: 0;
+}
+
+.footer-container {
+    width: 85%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-text p {
+    font-size: 15px;
+    color: #bbb;
+}
+
+.footer-social {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    width: 40px;
+    height: 40px;
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.footer-social a:hover {
+    background-color: #ff0022;
+    transform: translateY(-3px);
+}
+
+/* =======================================================
+   شاشات الموبايل والتابلت (Responsive Media Queries)
+======================================================= */
+
+@media (max-width: 991px) {
+    .contant {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 0;
+        gap: 40px;
+    }
+    
+    .contant-text p {
+        width: 100%;
+    }
+    
+    .contant-text h1 {
+        font-size: 55px;
+    }
+    
+    .contant-icons {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+        margin-top: 10px;
+    }
+    
+    #testimonial .row {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    
+    .contant-text h1 {
+        font-size: 40px;
+    }
+    
+    .container1 .heading {
+        font-size: 32px;
+    }
+    
+    .footer-container {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
